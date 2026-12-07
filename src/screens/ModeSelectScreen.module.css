@@ -20,15 +20,39 @@
 
 .productName {
   flex: 1;
-  text-align: center;
-  font-size: 15px;
-  font-weight: 700;
-  color: #94a3b8;
-  letter-spacing: 0.04em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
   padding: 0 12px;
   white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  min-width: 0;
+}
+
+.productMark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: #1a3f6f;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.productBrand {
+  font-size: 20px;
+  font-weight: 900;
+  color: #1a3f6f;
+  letter-spacing: 0.04em;
+}
+
+.productSub {
+  font-size: 16px;
+  font-weight: 700;
+  color: #475569;
+  letter-spacing: 0.08em;
 }
 
 .clockTime {
