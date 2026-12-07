@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import { getTodayStatuses, getUsers, getClockOffsetMs, CLOCK_WARN_MS } from '../lib/db'
-import { PRODUCT_NAME, PRODUCT_BRAND, PRODUCT_SUB } from '../lib/product'
+import { PRODUCT_NAME } from '../lib/product'
 import styles from './ModeSelectScreen.module.css'
 
 
@@ -37,14 +37,13 @@ function Clock() {
         <div className={styles.dateYear}>{year}</div>
         <div className={styles.dateMonthDay}>{monthDay}</div>
       </div>
-      <div className={styles.productName} aria-label={PRODUCT_NAME}>
+      <div className={styles.productName}>
         <span className={styles.productMark} aria-hidden="true">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
             <path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><rect x="9" y="9" width="6" height="6" rx="1"/>
           </svg>
         </span>
-        <span className={styles.productBrand}>{PRODUCT_BRAND}</span>
-        <span className={styles.productSub}>{PRODUCT_SUB}</span>
+        <span className={styles.productText}>{PRODUCT_NAME}</span>
       </div>
       <div className={styles.clockTime}>{time}</div>
     </>
