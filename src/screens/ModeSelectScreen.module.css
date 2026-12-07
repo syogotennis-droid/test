@@ -36,7 +36,7 @@
   width: 28px;
   height: 28px;
   border-radius: 8px;
-  background: #1a3f6f;
+  background: #374151;
   color: #fff;
   flex-shrink: 0;
 }
@@ -44,14 +44,14 @@
 .productBrand {
   font-size: 20px;
   font-weight: 900;
-  color: #1a3f6f;
+  color: #1f2937;
   letter-spacing: 0.04em;
 }
 
 .productSub {
   font-size: 16px;
   font-weight: 700;
-  color: #475569;
+  color: #6b7280;
   letter-spacing: 0.08em;
 }
 
