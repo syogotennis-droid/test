@@ -3,6 +3,8 @@
 ## 概要
 QRコード（またはPIN）で出退勤を打刻するシステム。タブレット（打刻）とPC（管理画面）でデータを共有する。
 
+製品名は「K&E勤怠システム」（`src/lib/product.js` の `PRODUCT_NAME`。補助金の要件で画面に出す：管理画面のログイン・左上、ブラウザのタブ、打刻画面の上部、打刻画面の⚙のログイン。Androidアプリのアイコン名は「QR打刻システム」のまま）。
+
 ## 技術スタック
 - React 18 + Vite（CSS Modules）
 - Cloudflare Pages（画面の公開）+ Pages Functions（API: `functions/api/[[route]].js`）

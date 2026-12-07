@@ -6,6 +6,7 @@ import TabletApp from './tablet/TabletApp.jsx'
 import AdminScreen from './screens/AdminScreen.jsx'
 import ErrorBoundary from './ErrorBoundary.jsx'
 import { adminLogin, adminLogout, hasAdminSession, ADMIN_PIN_LENGTH } from './lib/db.js'
+import { PRODUCT_NAME } from './lib/product'
 import './styles/global.css'
 
 const ADMIN_SESSION_KEY = 'adminSessionExpiry'
@@ -130,7 +131,8 @@ function AdminRoute() {
           </svg>
         </div>
 
-        {/* Title */}
+        {/* Product name + title */}
+        <div style={{ fontWeight: 700, fontSize: '0.85rem', color: '#1a3f6f', marginBottom: 6 }}>{PRODUCT_NAME}</div>
         <div style={{ fontWeight: 800, fontSize: '1.4rem', color: '#111827', marginBottom: 24 }}>
           管理者ログイン
         </div>

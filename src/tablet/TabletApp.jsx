@@ -10,6 +10,7 @@ import AdminScreen from '../screens/AdminScreen'
 import EmployeeCalendarScreen from '../screens/EmployeeCalendarScreen'
 import DeviceSetupScreen from '../screens/DeviceSetupScreen'
 import SyncStatus from '../screens/SyncStatus'
+import { PRODUCT_NAME } from '../lib/product'
 import styles from './TabletApp.module.css'
 
 const STATE = {
@@ -50,6 +51,7 @@ function AdminPinOverlay({ onSuccess, onClose }) {
   return (
     <div style={{position:'fixed',inset:0,background:'rgba(0,0,0,0.6)',display:'flex',alignItems:'center',justifyContent:'center',zIndex:200}}>
       <div style={{background:'#fff',borderRadius:20,padding:'28px 24px 24px',width:'min(340px,92vw)',display:'flex',flexDirection:'column',gap:16}}>
+        <div style={{textAlign:'center',fontWeight:700,fontSize:'0.8rem',color:'#64748b'}}>{PRODUCT_NAME}</div>
         <div style={{textAlign:'center',fontWeight:800,fontSize:'1.1rem',color:'#1a3f6f'}}>管理者ログイン</div>
         <div style={{display:'flex',justifyContent:'center',gap:8,flexWrap:'wrap'}}>
           {Array.from({length:ADMIN_PIN_LENGTH}).map((_,i) => (

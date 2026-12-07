@@ -20,6 +20,10 @@
   height: 100dvh;
 }
 
+.sidebarProduct {
+  line-height: 1.35;
+}
+
 .sidebarHeader {
   display: flex;
   align-items: center;

@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import { getTodayStatuses, getUsers, getClockOffsetMs, CLOCK_WARN_MS } from '../lib/db'
+import { PRODUCT_NAME } from '../lib/product'
 import styles from './ModeSelectScreen.module.css'
 
 
@@ -36,6 +37,7 @@ function Clock() {
         <div className={styles.dateYear}>{year}</div>
         <div className={styles.dateMonthDay}>{monthDay}</div>
       </div>
+      <div className={styles.productName}>{PRODUCT_NAME}</div>
       <div className={styles.clockTime}>{time}</div>
     </>
   )

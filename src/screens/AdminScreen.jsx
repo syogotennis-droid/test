@@ -26,6 +26,7 @@ import {
   isContractUser, isHourlyUser, employeeTypeFor, userAsOf, typeHistoryWith, getContractEnabled, EMPLOYEE_TYPE_LABELS,
 } from '../lib/db'
 import { nextUserId } from '../lib/userIds'
+import { PRODUCT_NAME } from '../lib/product'
 import QRGeneratorScreen from './QRGeneratorScreen'
 import CopyFromDay from './CopyFromDay'
 import WorkItemSettings from './WorkItemSettings'
@@ -167,7 +168,7 @@ export default function AdminScreen({ onBack, isTablet = false }) {
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
             <rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/>
           </svg>
-          管理メニュー
+          <span className={styles.sidebarProduct}>{PRODUCT_NAME}</span>
         </div>
         <nav className={styles.sidebarNav}>
           {SIDEBAR_ITEMS.map(item => (
